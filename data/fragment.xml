@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<response>
+    <row _id="row-j2a6.hakf-92ap" _uuid="00000000-0000-0000-FFB4-11796480990A" _position="0" _address="https://data.cityofnewyork.us/resource/_25th-nujf/row-j2a6.hakf-92ap">
+        <brth_yr>2011</brth_yr>
+        <gndr>FEMALE</gndr>
+        <ethcty>ASIAN AND PACIFIC ISLANDER</ethcty>
+        <nm>Chloe</nm>
+        <cnt>71</cnt>
+        <rnk>1</rnk>
+    </row>
+    <row _id="row-lbh1-zsqh.j2og" _uuid="00000000-0000-0000-1003-07574C87C8E9" _position="0" _address="https://data.cityofnewyork.us/resource/_25th-nujf/row-lbh1-zsqh.j2og">
+        <brth_yr>2011</brth_yr>
+        <gndr>FEMALE</gndr>
+        <ethcty>ASIAN AND PACIFIC ISLANDER</ethcty>
+        <nm>Olivia</nm>
+        <cnt>71</cnt>
+        <rnk>1</rnk>
+    </row>
+    <row _id="row-uh91.m7xy.ihwj" _uuid="00000000-0000-0000-40E6-57E3CA61EC37" _position="0" _address="https://data.cityofnewyork.us/resource/_25th-nujf/row-uh91.m7xy.ihwj">
+        <brth_yr>2011</brth_yr>
+        <gndr>FEMALE</gndr>
+        <ethcty>ASIAN AND PACIFIC ISLANDER</ethcty>
+        <nm>Emma</nm>
+        <cnt>66</cnt>
+        <rnk>2</rnk>
+    </row>
+</response>
